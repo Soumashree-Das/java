@@ -1,0 +1,58 @@
+types of inheritance
+q5 of day3
+abstract methods and abstract classes
+🔹 1. Interface-Based Design (Q1 & Q2)
+Interfaces in Java
+Declaring interface variables (implicitly public static final)
+Declaring abstract methods in interface
+implements keyword
+Multiple interface implementation
+🔹 2. Hybrid Inheritance (Class + Interface)
+Extending a class + implementing interface together
+Order:
+extends first
+implements after
+Combining data from superclass + interface
+🔹 3. Abstract Class + Interface Together (Q2)
+Difference between abstract class vs interface (deep level)
+Extending abstract class while implementing interfaces
+Calling abstract + implemented methods together
+🔹 4. Concrete Class Concept
+What is a concrete class
+Implementing all abstract methods
+Object creation of concrete class
+🔹 5. Packages in Java (Q3)
+Creating packages
+package keyword
+Folder structure of packages
+Compiling with packages
+Importing classes:
+import package.*
+import package.ClassName
+🔹 6. Cross-Package Inheritance
+Extending a class from another package
+Access rules across packages
+Use of public and protected in packages
+🔹 7. Multi-file Program Structure
+Writing classes in separate files
+Compilation order
+Running packaged programs
+🔹 8. Conditional Filtering Logic (Q3 specific)
+Filtering objects based on conditions
+Date/experience comparison logic
+Combining multiple conditions (&&)
+🔹 Extra (VERY IMPORTANT for Viva)
+Interface vs Abstract class (advanced differences)
+Why Java doesn’t support multiple inheritance but supports interfaces
+Difference between extends vs implements
+Package vs folder
+
+study command line argument concept
+
+day7->Q5
+
+bufferedReader and Writer
+filereader and writer
+Arraylist and array diff
+sort function on arraylist(how it works)
+lambda function
