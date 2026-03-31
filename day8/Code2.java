@@ -1,6 +1,6 @@
 import javax.swing.*;
 
-public class Code3 {
+public class Code2 {
 
     public static void main(String[] args) {
         JFrame j = new JFrame();
